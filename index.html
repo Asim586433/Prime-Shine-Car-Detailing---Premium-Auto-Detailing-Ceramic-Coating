@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Prime Shine Car Detailing – premium auto detailing in your local area. Ceramic coating, interior & exterior cleaning, and eco-friendly car care. Book online for a spotless shine!">
+  <meta name="keywords" content="car detailing near me, car detailing service, auto detailing, ceramic coating, interior car cleaning, mobile detailing, prime shine">
+  <meta name="author" content="Prime Shine Car Detailing">
+  <meta name="robots" content="index, follow">
+  <title>Prime Shine Car Detailing | Premium Auto Detailing & Ceramic Coating</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      line-height: 1.5;
+      background: #ffffff;
+      color: #111;
+      scroll-behavior: smooth;
+    }
+
+    /* color scheme: black, white, blue */
+    :root {
+      --primary: #0a4b8c;
+      --primary-dark: #063a6b;
+      --black: #000000;
+      --white: #ffffff;
+      --gray-bg: #f8fafc;
+      --gray-light: #eef2f6;
+      --shadow: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02);
+    }
+
+    /* Typography */
+    h1, h2, h3 {
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    h2 { font-size: 2rem; margin-bottom: 1.5rem; text-align: center; }
+    h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header & Navigation */
+    .navbar {
+      background: var(--black);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 0.75rem 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: white;
+      text-decoration: none;
+    }
+    .logo span {
+      color: #2c8eda;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      list-style: none;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      color: #2c8eda;
+    }
+    .menu-toggle {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: white;
+    }
+
+    /* Buttons & CTA */
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .btn:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 12px rgba(10,75,140,0.3);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+    .btn-outline:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+    /* Hero section */
+    .hero {
+      background: linear-gradient(107deg, #0a0c10 0%, #10141c 100%);
+      color: white;
+      padding: 5rem 0;
+    }
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    .hero-content {
+      flex: 1;
+    }
+    .hero-image {
+      flex: 1;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+    .hero h1 {
+      font-size: 3rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin: 1.5rem 0;
+      opacity: 0.9;
+    }
+
+    /* sections */
+    section {
+      padding: 4rem 0;
+    }
+    .bg-light {
+      background: var(--gray-bg);
+    }
+
+    /* services cards */
+    .services-grid, .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+    .service-card, .pricing-card {
+      background: white;
+      padding: 1.8rem;
+      border-radius: 1.5rem;
+      box-shadow: var(--shadow);
+      transition: 0.2s ease;
+      border: 1px solid #eef2f6;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.1);
+    }
+    .service-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .pricing-card .price {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 1rem 0;
+    }
+
+    /* gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .gallery-item {
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      box-shadow: var(--shadow);
+      background: #f0f2f5;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+    .gallery-item img:hover {
+      transform: scale(1.03);
+    }
+
+    /* booking form */
+    .booking-form {
+      background: white;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 2rem;
+      border-radius: 28px;
+      box-shadow: 0 20px 35px -10px rgba(0,0,0,0.1);
+    }
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 0.9rem;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      font-family: inherit;
+      transition: 0.2s;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--primary);
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(10,75,140,0.2);
+    }
+    .confirmation-msg {
+      background: #e0f2fe;
+      color: #075985;
+      padding: 1rem;
+      border-radius: 30px;
+      text-align: center;
+      margin-top: 1rem;
+      display: none;
+    }
+    footer {
+      background: #0a0c10;
+      color: #aaa;
+      padding: 2rem 0;
+      text-align: center;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+    /* mobile responsive */
+    @media (max-width: 850px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: black;
+        padding: 1rem 0;
+        gap: 1rem;
+      }
+      .nav-links.active {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      .hero-grid {
+        flex-direction: column;
+      }
+      h2 {
+        font-size: 1.8rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 1rem;
+      }
+      .btn {
+        padding: 0.7rem 1.5rem;
+      }
+    }
+    /* loading performance: images lazy */
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Prime<span>Shine</span></a>
+      <div class="menu-toggle" id="mobile-menu">☰</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Book Now</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- Home Hero Section with AI realistic image -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Showroom Shine,<br> Every Single Time.</h1>
+        <p>Premium car detailing & ceramic coating. Eco-friendly products, expert hands. Serving local car owners with perfection.</p>
+        <a href="#booking" class="btn">📅 Book Appointment →</a>
+        <div style="margin-top: 1.5rem; font-size: 0.9rem;">⭐ 4.9 ★ (287+ reviews) | Mobile detailing available</div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.pexels.com/photos/119435/pexels-photo-119435.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Luxury car detailing premium shine - professional auto detail" loading="eager" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="bg-light">
+    <div class="container">
+      <h2>About Prime Shine</h2>
+      <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+        <p style="font-size: 1.1rem;">Founded in 2018, Prime Shine Car Detailing has become the trusted name for car enthusiasts and daily drivers alike. We combine state-of-the-art equipment, eco-friendly solutions, and meticulous craftsmanship to bring back that new-car glow. Our team is IICRC certified and we treat every vehicle like it's our own. Located in the heart of the city, we offer both shop services and on-site mobile detailing.</p>
+        <p style="margin-top: 1rem;"><strong>📍 Address:</strong> 123 Auto Lane, Suite 200, Detroit, MI 48201 <br> <strong>📞 Phone:</strong> (555) 789-2323 &nbsp;|&nbsp; <strong>✉️ Email:</strong> shine@primeshine.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2>Our Premium Services</h2>
+      <div class="services-grid">
+        <div class="service-card"><div class="service-icon">🧼</div><h3>Exterior Detailing</h3><p>Hand wash, clay bar treatment, polish & sealant. Restores gloss and removes contaminants. Perfect for that mirror finish.</p></div>
+        <div class="service-card"><div class="service-icon">🪑</div><h3>Interior Detailing</h3><p>Deep vacuum, steam cleaning, leather conditioning, and odor elimination. Cabin feels fresh and spotless.</p></div>
+        <div class="service-card"><div class="service-icon">✨</div><h3>Full Detail</h3><p>Complete inside & out plus engine bay cleaning & wax. Ultimate protection and showroom quality results.</p></div>
+        <div class="service-card"><div class="service-icon">🔮</div><h3>Ceramic Coating</h3><p>Nano-ceramic protection for years of hydrophobic, UV-resistant shine. Keeps paint like glass.</p></div>
+        <div class="service-card"><div class="service-icon">⚙️</div><h3>Engine Bay Cleaning</h3><p>Degrease, dress, and protect your engine bay. Improve longevity and look brand new under the hood.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="bg-light">
+    <div class="container">
+      <h2>Transparent Pricing</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card"><h3>Exterior Detail</h3><div class="price">$129</div><p>Sedan/SUV. Wash, clay, sealant, wheels & tires.</p></div>
+        <div class="pricing-card"><h3>Interior Detail</h3><div class="price">$149</div><p>Full interior shampoo, leather care, glass cleaning.</p></div>
+        <div class="pricing-card"><h3>Full Detail</h3><div class="price">$249</div><p>Complete interior + exterior + engine wipe. Best value.</p></div>
+        <div class="pricing-card"><h3>Ceramic Coating</h3><div class="price">$599+</div><p>1-5 year coating, paint correction, professional application.</p></div>
+        <div class="pricing-card"><h3>Engine Bay Detail</h3><div class="price">$79</div><p>Degrease, dress, protect. Available as add-on.</p></div>
+      </div>
+      <p style="text-align: center; margin-top: 2rem;">*Prices vary for large trucks/SUVs. Contact us for exact quote.</p>
+    </div>
+  </section>
+
+  <!-- Gallery with AI realistic car detailing images (high quality free stock with realistic detailing look) -->
+  <section id="gallery">
+    <div class="container">
+      <h2>Our Work Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="https://images.pexels.com/photos/248547/pexels-photo-248547.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Professional car detailing exterior shine" loading="lazy"></div>
+        <div class="gallery-item"><img src="https://images.pexels.com/photos/3802510/pexels-photo-3802510.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Ceramic coating application on luxury car" loading="lazy"></div>
+        <div class="gallery-item"><img src="https://images.pexels.com/photos/756735/pexels-photo-756735.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Interior car deep cleaning and vacuum" loading="lazy"></div>
+        <div class="gallery-item"><img src="https://images.pexels.com/photos/12777031/pexels-photo-12777031.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Engine bay cleaning before and after" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Book Appointment + Contact combined -->
+  <section id="booking" class="bg-light">
+    <div class="container">
+      <h2>Reserve Your Slot</h2>
+      <div class="booking-form" id="bookingFormContainer">
+        <form id="appointmentForm">
+          <div class="form-group"><label>Full Name *</label><input type="text" id="name" required placeholder="John Carter"></div>
+          <div class="form-group"><label>Phone Number *</label><input type="tel" id="phone" required placeholder="(555) 123-4567"></div>
+          <div class="form-group"><label>Email *</label><input type="email" id="email" required placeholder="john@example.com"></div>
+          <div class="form-group"><label>Select Service *</label><select id="service" required><option value="">-- Choose service --</option><option>Exterior Detailing</option><option>Interior Detailing</option><option>Full Detail</option><option>Ceramic Coating</option><option>Engine Bay Cleaning</option></select></div>
+          <div class="form-group"><label>Preferred Date *</label><input type="date" id="date" required></div>
+          <div class="form-group"><label>Preferred Time *</label><select id="time" required><option value="">Select time</option><option>09:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>01:00 PM</option><option>02:00 PM</option><option>03:00 PM</option><option>04:00 PM</option></select></div>
+          <div class="form-group"><label>Additional Message (car model, special requests)</label><textarea id="message" rows="2" placeholder="e.g., Tesla Model 3, need ceramic coating quote"></textarea></div>
+          <button type="submit" class="btn" style="width:100%;">✅ Confirm Booking</button>
+        </form>
+        <div id="confirmationMsg" class="confirmation-msg"></div>
+      </div>
+      <!-- Contact area -->
+      <div id="contact" style="margin-top: 3rem; text-align: center;">
+        <h3 style="margin-bottom: 0.5rem;">📞 Get in touch</h3>
+        <p><strong>Phone:</strong> (555) 789-2323 &nbsp;|&nbsp; <strong>Email:</strong> shine@primeshine.com</p>
+        <p><strong>Business Hours:</strong> Mon - Sat: 8AM – 7PM | Sun: 10AM – 4PM</p>
+        <p>📍 123 Auto Lane, Detroit, MI 48201 - Free parking available.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>© 2025 Prime Shine Car Detailing | Premium Auto Detailing</div>
+    <div>📍 Local Car Detailing Near Me | Ceramic Coating Experts</div>
+  </div>
+</footer>
+
+<!-- SEO optimization scripts: just dynamic year, no heavy loads -->
+<script>
+  // Mobile menu toggle
+  const menuToggle = document.getElementById('mobile-menu');
+  const navLinks = document.getElementById('nav-links');
+  if(menuToggle) {
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  }
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href');
+      if(targetId === "#" || targetId === "") return;
+      const targetElem = document.querySelector(targetId);
+      if(targetElem) {
+        e.preventDefault();
+        targetElem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if(navLinks.classList.contains('active')) navLinks.classList.remove('active');
+      }
+    });
+  });
+
+  // Booking form logic with confirmation message & dummy storage
+  const form = document.getElementById('appointmentForm');
+  const confirmDiv = document.getElementById('confirmationMsg');
+  form.addEventListener('submit', function(event) {
+    event.preventDefault();
+    // Gather values
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const service = document.getElementById('service').value;
+    const date = document.getElementById('date').value;
+    const time = document.getElementById('time').value;
+    if(!name || !phone || !email || !service || !date || !time) {
+      confirmDiv.style.display = "block";
+      confirmDiv.style.background = "#fee2e2";
+      confirmDiv.style.color = "#b91c1c";
+      confirmDiv.innerHTML = "⚠️ Please fill all required fields before booking.";
+      setTimeout(() => { confirmDiv.style.display = "none"; }, 2500);
+      return;
+    }
+    // Simple email format validation
+    const emailPattern = /^[^\s@]+@([^\s@.,]+\.)+[^\s@.,]{2,}$/;
+    if(!emailPattern.test(email)) {
+      confirmDiv.style.display = "block";
+      confirmDiv.style.background = "#fee2e2";
+      confirmDiv.style.color = "#b91c1c";
+      confirmDiv.innerHTML = "❌ Please enter a valid email address.";
+      setTimeout(() => { confirmDiv.style.display = "none"; }, 2500);
+      return;
+    }
+    // Success confirmation
+    const successMsg = `🎉 Thank you ${name}! Your ${service} appointment has been scheduled for ${date} at ${time}. We'll send a confirmation to ${email} within 1 hour.`;
+    confirmDiv.style.display = "block";
+    confirmDiv.style.background = "#d1fae5";
+    confirmDiv.style.color = "#065f46";
+    confirmDiv.innerHTML = successMsg;
+    // Optionally reset form? not resetting for demo but could clear some fields
+    form.reset();
+    // hide message after 6 seconds
+    setTimeout(() => {
+      confirmDiv.style.display = "none";
+    }, 6000);
+    // Log to console for simulation
+    console.log("Booking saved:", { name, phone, email, service, date, time, message: document.getElementById('message').value });
+  });
+
+  // Set min date for booking: today's date
+  const today = new Date().toISOString().split('T')[0];
+  const dateInput = document.getElementById('date');
+  if(dateInput) dateInput.min = today;
+</script>
+
+<!-- SEO Meta additional and local business structured data for better ranking -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoDetailer",
+  "name": "Prime Shine Car Detailing",
+  "image": "https://images.pexels.com/photos/119435/pexels-photo-119435.jpeg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Auto Lane Suite 200",
+    "addressLocality": "Detroit",
+    "addressRegion": "MI",
+    "postalCode": "48201",
+    "addressCountry": "US"
+  },
+  "telephone": "+15557892323",
+  "priceRange": "$$",
+  "openingHours": "Mo-Sa 08:00-19:00, Su 10:00-16:00",
+  "sameAs": ["https://www.instagram.com/primeshineauto"],
+  "description": "Car detailing near me - expert auto detailing, ceramic coating, interior car cleaning and mobile services.",
+  "keywords": "car detailing service, auto detailing, ceramic coating near me"
+}
+</script>
+</body>
+</html>
